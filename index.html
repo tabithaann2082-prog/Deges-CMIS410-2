@@ -1,38 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Two-Column Fixed Layout</title>
- <meta charset="utf-8" />   
-   <link href="styles.css" rel="stylesheet" />
 
-<!--
-Provided 2 column fixed layout in CMIS 410 - for educational purposes only
-Your Name: Tabitha Deges
-Today's Date: 12/1/2026
+	<!-- 
+		Final Project CMIS 410
+		Author: Tabitha Deges
+		Date: 12/02/2026
+		
+		These web pages are for educational purposes only, all content should be considered fictional. 
+	
+	-->
 
--->
+
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Home | Ms. Pat's Kids Fund</title>
+   <link href="styles.css" rel="stylesheet">
 </head>
+
 <body>
-<div id="container">
-	<div id="header"> 
-		<img src="samplelogo.png" alt="sample logo" />
-	</div> <!-- header ends here -->
-	<div id="navbar"> 
-		<p>This is the Navbar</p> 
-	</div> <!-- navbar ends here -->
-	<div id="sidebar"> 
-		<p>This is the Sidebar column</p> 
-	</div> <!-- sidebar column ends here -->
-	<div id="main"> 
-		<p>This is the Main column</p> 
-	</div> <!-- main column ends here -->
-	<div id="footer"> 
-		<p>This is the Footer</p> 
-	</div> <!-- footer ends here -->
 
-</div> <!-- container ends here -->
+   <header>
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Ms. Pat's Kids Fund handprint logo"></a>
+      <div>
+         <p class="brand">Ms. Pat's Kids Fund</p>
+         <p>Helping children • Supporting families • Plattsmouth, Nebraska</p>
+      </div>
+      <img class="banner" src="images/banner.jpg" alt="Colorful children’s handprints hanging outdoors">
+   </header>
+   <div class="rainbow" aria-hidden="true"></div>
 
+   <nav aria-label="Main navigation">
+      <ul>
+         <li><a href="index.html" aria-current="page">Home</a></li>
+         <li><a href="about.html">About Us</a></li>
+         <li><a href="programs.html">Programs &amp; Events</a></li>
+         <li><a href="getinvolved.html">Get Involved</a></li>
+      </ul>
+   </nav>
 
+   <main>
+      <div class="home-layout">
+         <article>
+             <h1>Welcome to Ms. Pat's Kids Fund</h1>
 
+         <p><strong>Helping Children. Supporting Families.
+            Continuing a Legacy of Kindness.</strong></p>
+
+         <p>Our family proudly continues Ms. Pat's mission by
+            helping children and families throughout Plattsmouth
+            and the surrounding communities. From school supplies,
+            clothing, and glasses to beds, bedding, and sports
+            activities, we strive to help wherever there is a need.</p>
+
+         <p>While many know us through our annual fundraiser,
+            Back-to-School support, and Christmas Adopt-A-Family
+            program, our mission extends far beyond these events.
+            We help local children and families all year long.</p>
+
+         <p>With the generosity and support of our community,
+            we can continue what Ms. Pat started - one child,
+            one family, and one act of kindness at a time.</p>
+         <figure class="glasses"><img src="images/kids-glasses.jpg" alt="Illustrative collage of three children wearing eyeglasses">
+            <figcaption>Helping children access the glasses they need. AI-generated.</figcaption>
+         </figure>
+         </article>
+         <figure><img src="images/family-shopping.jpg" alt="Family gathered together during holiday shopping">
+            <figcaption>Inspired by her giving heart, we are now four generations strong - one family, one mission, rooted in love, kindness, and service. (2026 Shopping Day).</figcaption>
+         </figure>
+      </div>
+      <section>
+         <h2>Annual Cookoff Fundraiser</h2>
+         <div class="intro">
+            <div>
+               <p>Join us Sunday, December 6, 2026, from 4–6 p.m. at the Plattsmouth VFW.</p>
+               <p>Soup, stew and chowder competition, hot dogs, cinnamon rolls and raffles. Children eat free!</p>
+               <table>
+                  <caption>Cookoff admission and entry</caption>
+                  <thead>
+                     <tr>
+                        <th scope="col">Activity</th>
+                        <th scope="col">Cost</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     <tr>
+                        <td>Competition entry</td>
+                        <td>$10</td>
+                     </tr>
+                     <tr>
+                        <td>All-you-can-eat tasting</td>
+                        <td>$5</td>
+                     </tr>
+                     <tr>
+                        <td>Children</td>
+                        <td>Free</td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+            <figure><a href="images/cookoff.jpg" target="_blank" rel="noopener noreferrer"><img src="images/cookoff.jpg" alt="Cookoff fundraiser flyer; event details and prices are provided alongside"></a>
+               <figcaption></figcaption>
+            </figure>
+         </div>
+      </section>
+   </main>
+
+    <footer>
+      <p>Ms. Pat's Kids Fund | Plattsmouth, Nebraska</p>
+      <p> <a>Email: MsPatsKids@gmail.com</a> | Call: 402-222-7777</a> | <a href="https://www.facebook.com/profile.php?id=100072440082960">Facebook</a></p>
+       <p >CMIS 410 Web Page Development Final Project</p>
+   </footer>
 </body>
 </html>
